@@ -1,7 +1,27 @@
-### Hi, I'm Dalasi (`dalasi-huang`) 👋
+<div align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Dalasi — Backend Systems · Calm Tools · AI" />
+</div>
 
-Software developer building small, practical developer tools and exploring AI workflows.
+<br/>
 
-- Building [**uv-ncu**](https://github.com/dalasi-huang/uv-ncu) — `npm-check-updates` for `uv` (`pyproject.toml` dependency upgrader).
-- Usually coding with **Python**, **TypeScript**, **Go**, and **Java**.
-- Reach me via [Email](mailto:19141954167@163.com) (`19141954167@163.com`) or [X (@DalasiKyrie)](https://x.com/DalasiKyrie).
+<div align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Tech Stack — Java, Go, Python, Linux, Docker, Redis, MQ, GPT, Claude, Gemini" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/harmonic.svg" width="100%" alt="Order in Motion — Kinetic Harmonic Field" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/signature.svg" width="260" alt="Dalasi signature" />
+  <br/>
+  <samp>
+    <a href="https://x.com/DalasiKyrie">X · @DalasiKyrie</a>
+    &nbsp;&nbsp;/&nbsp;&nbsp;
+    <a href="mailto:19141954167@163.com">Mail · 19141954167@163.com</a>
+  </samp>
+</div>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="Order in Motion — Kinetic Harmonic Field">
+  <defs>
+    <linearGradient id="lis" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="880" height="210" rx="14"/></clipPath>
+  </defs>
+  <style>
+    @keyframes spinCW  { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes traceLoop {
+      0%   { stroke-dashoffset: 580; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.45; }
+      50%      { opacity: 1; }
+    }
+    .cw-1  { transform-origin: 660px 105px; animation: spinCW 28s linear infinite; }
+    .ccw-1 { transform-origin: 660px 105px; animation: spinCCW 20s linear infinite; }
+    .cw-2  { transform-origin: 660px 105px; animation: spinCW 14s linear infinite; }
+    .trace { stroke-dasharray: 92 488; animation: traceLoop 4.8s linear infinite; }
+    .core  { animation: breathe 3.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="880" height="210" fill="#0b0f19"/>
+    <rect x="0.75" y="0.75" width="878.5" height="208.5" rx="14" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+
+    <!-- Left Typography -->
+    <text x="44" y="56" font-family="'Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" letter-spacing="1.6" fill="#38bdf8">KINETIC HARMONIC // FIELD</text>
+    <text x="44" y="100" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#f8fafc">Order in Motion.</text>
+    <text x="44" y="132" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14" fill="#94a3b8">Pure geometry, zero clutter — built with math &amp; patience.</text>
+    <text x="44" y="172" font-family="'Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" letter-spacing="1" fill="#64748b">LESS NOISE · SHARPER SIGNAL</text>
+
+    <!-- Right Optical Gyroscope / Lissajous Sculpture -->
+    <line x1="540" y1="105" x2="780" y2="105" stroke="#1e293b" stroke-dasharray="3 5"/>
+    <line x1="660" y1="20" x2="660" y2="190" stroke="#1e293b" stroke-dasharray="3 5"/>
+
+    <g class="cw-1">
+      <ellipse cx="660" cy="105" rx="84" ry="34" fill="none" stroke="#38bdf8" stroke-opacity="0.36" stroke-width="1.2"/>
+      <circle cx="744" cy="105" r="3.5" fill="#38bdf8"/>
+    </g>
+    <g class="ccw-1">
+      <ellipse cx="660" cy="105" rx="84" ry="34" transform="rotate(60 660 105)" fill="none" stroke="#818cf8" stroke-opacity="0.36" stroke-width="1.2"/>
+      <circle cx="576" cy="105" r="3.5" fill="#818cf8"/>
+    </g>
+    <g class="cw-2">
+      <ellipse cx="660" cy="105" rx="84" ry="34" transform="rotate(120 660 105)" fill="none" stroke="#c084fc" stroke-opacity="0.36" stroke-width="1.2"/>
+      <circle cx="660" cy="71" r="3" fill="#c084fc"/>
+    </g>
+
+    <!-- Glowing figure-8 harmonic loop -->
+    <path d="M 572 105 C 572 56, 636 56, 660 105 C 684 154, 748 154, 748 105 C 748 56, 684 56, 660 105 C 636 154, 572 154, 572 105 Z"
+          fill="none" stroke="url(#lis)" stroke-width="1.2" stroke-opacity="0.34"/>
+    <path class="trace" d="M 572 105 C 572 56, 636 56, 660 105 C 684 154, 748 154, 748 105 C 748 56, 684 56, 660 105 C 636 154, 572 154, 572 105 Z"
+          fill="none" stroke="url(#lis)" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="660" cy="105" r="4" fill="#f8fafc" class="core"/>
+  </g>
+</svg>
