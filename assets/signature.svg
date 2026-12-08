@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="92" viewBox="0 0 420 92" role="img" aria-label="Dalasi signature">
   <defs>
     <linearGradient id="sig" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="52%" stop-color="#a78bfa"/>
-      <stop offset="100%" stop-color="#e2e8f0"/>
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="52%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#0f172a"/>
     </linearGradient>
   </defs>
   <style>
@@ -32,5 +32,5 @@
   <path class="stroke"
     d="M 62 68 C 58 44, 68 18, 82 16 C 98 14, 114 32, 108 52 C 102 70, 74 72, 62 64 C 86 62, 116 54, 128 44 C 118 46, 114 64, 126 64 C 136 64, 142 48, 146 44 C 144 56, 146 64, 156 62 C 168 60, 180 26, 184 16 C 176 36, 174 64, 186 64 C 198 64, 210 50, 222 44 C 210 46, 206 64, 218 64 C 228 64, 236 50, 240 44 C 238 56, 242 64, 254 60 C 266 56, 276 44, 272 42 C 266 40, 260 52, 274 56 C 284 60, 278 70, 266 68 C 282 66, 298 52, 306 44 C 304 56, 306 64, 318 62 C 330 60, 344 54, 358 52"
     fill="none" stroke="url(#sig)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle class="dot" cx="312" cy="32" r="2.2" fill="#38bdf8"/>
+  <circle class="dot" cx="312" cy="32" r="2.2" fill="#0284c7"/>
 </svg>
